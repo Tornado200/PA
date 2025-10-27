@@ -1,0 +1,12 @@
+import sys
+
+
+x=int(sys.argv[1])
+
+suma=0
+for i in range(1,x):
+    if suma<x:
+        suma+=i
+    else:
+        break
+print(suma, " ", i-1)
